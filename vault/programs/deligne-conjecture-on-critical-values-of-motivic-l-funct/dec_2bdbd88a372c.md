@@ -6,7 +6,7 @@ title: "Decompose: Formalize Deligne conjecture on coefficient-equivariant criti
 kind: "decompose"
 status: "verified"
 weight: 90
-downstream: 0
+downstream: 2
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/deligne-conjecture-on-critical-values-of-motivic-l-funct/#step-dec_2bdbd88a372c"
@@ -29,6 +29,10 @@ Write a clean, axiom-free Lean 4 statement capturing the exact target of Deligne
 ### Requires
 
 - [[programs/deligne-conjecture-on-critical-values-of-motivic-l-funct/pm-065-formalize|Formalize Deligne conjecture on coefficient-equivariant critical motivic L-values in Lean 4]]
+
+### Unlocks
+
+- [[programs/deligne-conjecture-on-critical-values-of-motivic-l-funct/frt_64eb0a59f6bb|Push the frontier: Deligne conjecture on coefficient-equivariant critical motivic L-values]]
 
 <!-- agihome:end -->
 

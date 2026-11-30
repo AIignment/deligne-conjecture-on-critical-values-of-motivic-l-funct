@@ -25,9 +25,11 @@ For every pure motive M over Q with coefficients in a number field E, in Deligne
 
 ## Steps
 
-- [[programs/deligne-conjecture-on-critical-values-of-motivic-l-funct/pm-065-formalize|Formalize Deligne conjecture on coefficient-equivariant critical motivic L-values in Lean 4]] `blocked` · w20
 - [[programs/deligne-conjecture-on-critical-values-of-motivic-l-funct/dec_2bdbd88a372c|Decompose: Formalize Deligne conjecture on coefficient-equivariant critical motivic L-values in Lean 4]] `verified` · w90
+- [[programs/deligne-conjecture-on-critical-values-of-motivic-l-funct/frt_64eb0a59f6bb|Push the frontier: Deligne conjecture on coefficient-equivariant critical motivic L-values]] `verified` · w60
+- [[programs/deligne-conjecture-on-critical-values-of-motivic-l-funct/pm-065-formalize|Formalize Deligne conjecture on coefficient-equivariant critical motivic L-values in Lean 4]] `blocked` · w20
 - [[programs/deligne-conjecture-on-critical-values-of-motivic-l-funct/pm-065-frontier|Map barriers, subcases & attack frontier for Deligne conjecture on coefficient-equivariant critical motivic L-values]] `open` · w30
+- [[programs/deligne-conjecture-on-critical-values-of-motivic-l-funct/task_7ded0f8bf78fde9d|Use the two-embedding Artin example to test comparison conventions]] `verified` · w10
 
 <!-- agihome:end -->
 
